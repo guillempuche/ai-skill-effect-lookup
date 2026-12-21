@@ -22,11 +22,7 @@ codex plugin add effect-lookup@ai-skill-effect-lookup
 ### Claude Code
 
 ```bash
-# Add marketplace (uses repo slug)
-/plugin marketplace add guillempuche/ai-skill-effect-lookup
-
-# Install plugin (plugin name is topic-only)
-/plugin install effect-lookup@guillempuche-ai-skill-effect-lookup
+/plugin install effect-lookup --marketplace guillempuche/ai-skill-effect-lookup
 ```
 
 ### Gemini CLI
