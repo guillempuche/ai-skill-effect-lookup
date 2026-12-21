@@ -1,0 +1,13 @@
+{
+  "skills": [
+    {
+      "name": "effect-lookup",
+      "version": "55db2595bd29",
+      "files": [
+        "SKILL.md",
+        "references/modules.md",
+        "references/patterns.md"
+      ]
+    }
+  ]
+}
